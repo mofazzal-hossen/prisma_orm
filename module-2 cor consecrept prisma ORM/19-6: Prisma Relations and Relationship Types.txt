@@ -343,4 +343,15 @@ $executeRaw	Custom SQL দিয়ে data modify
 - Feature Requests
 - Status-wise Issue Count
 - Average Issue Priority
+
+
+5. Important Notes: 
+1. aggregate() দিয়ে database statistics বের করা হয়।
+2. groupBy() দিয়ে একই ধরনের records group করা হয়।
+3. where group করার আগে individual records filter করে।
+4. having group তৈরি হওয়ার পরে condition প্রয়োগ করে।
+5. $queryRaw data retrieve করার জন্য।
+6. $executeRaw data modify করার জন্য।
+7. Raw Queries-এ SQL Injection থেকে বাঁচতে parameterized query ব্যবহার করতে হবে।
+8. Promise.all() দিয়ে independent queries একসঙ্গে execute করা যায়।
 ***************
