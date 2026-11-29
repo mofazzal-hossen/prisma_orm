@@ -328,4 +328,19 @@ aggregate()	Total, Average, Sum, Min, Max
 groupBy()	Status বা Type অনুযায়ী statistics
 $queryRaw	Custom SQL দিয়ে data retrieve
 $executeRaw	Custom SQL দিয়ে data modify
+
+
+
+
+
+4. Real-World Application: Issue Forge Dashboard
+একটি dashboard-এ নিচের statistics দেখাতে পারবে:
+
+- Total Issues
+- Open Issues
+- Resolved Issues
+- Bug Reports
+- Feature Requests
+- Status-wise Issue Count
+- Average Issue Priority
 ***************
